@@ -1,6 +1,6 @@
 # Sales-Analytics-Dashboard
 
-[English](README.md) | **Deutsch**
+[English Version](README.md)
 
 ## Über das Projekt
 Explorative Datenanalyse (EDA) von Anfang bis Ende mit dem Superstore-Sales-Datensatz von Kaggle: Datenbereinigung, statistische Analyse und interaktive Visualisierung mit Python und Power BI.
