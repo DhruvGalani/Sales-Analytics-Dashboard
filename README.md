@@ -1,5 +1,7 @@
 # Sales Analytics Dashboard
 
+[Deutsche Version](README.de.md)
+
 ## About the Project
 End-to-end Exploratory Data Analysis (EDA) project on the Kaggle Superstore Sales dataset. This project covers data cleaning, statistical analysis, and interactive visualization using Python and Power BI.
 
